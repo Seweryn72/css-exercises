@@ -1,20 +1,41 @@
 body {
   background: gray;
   font-family: sans-serif;
+  font-size: 12px;
 }
 
 .card {
   width: 400px;
   background: white;
   margin: 16px auto;
+  padding: 1px;
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  margin: 10px;
+  padding: 7px;
 }
 
 button {
   background: white;
+  display: block;
+  margin: auto;
+  padding: 8px 24px;
 }
+
+.button-container {
+  text-align: center;
+}
+
+
+
+/* - Just as a reference, the font size in the desired outcome image is 16px. Aim to replicate the image *within reason*. */
+
+/* <div class="card">
+      <h1 class="title">I'm a card</h1>
+      <div class="content">I have content inside me..lorem ipsum blah blah blah. Here's some stuff you need to read.</div>
+      <div class="button-container">and a <button>BIG BUTTON</button></div>
+    </div> */
